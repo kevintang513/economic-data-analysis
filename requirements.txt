@@ -1,0 +1,19 @@
+# Data Science Core
+jupyter>=1.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# FRED API
+fredapi>=0.5.0
+
+# Additional Data Analysis
+scipy>=1.10.0
+statsmodels>=0.14.0
+
+# Data Visualization
+plotly>=5.14.0
+
+# Environment Variables
+python-dotenv>=1.0.0
